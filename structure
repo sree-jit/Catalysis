@@ -1,0 +1,55 @@
+
+catalysis-multiscale-modelling/
+│
+├── README.md
+├── requirements.txt
+├── LICENSE
+│
+├── structures/
+│   ├── catalyst_builder.py
+│   ├── surface_generation.py
+│   ├── slab_optimization.py
+│   └── nanoparticle_builder.py
+│
+├── dft/
+│   ├── catalyst_geometry.py
+│   ├── adsorption_energy.py
+│   ├── electronic_structure.py
+│   ├── charge_analysis.py
+│   └── dos_analysis.py
+│
+├── reaction_mechanisms/
+│   ├── reaction_pathway.py
+│   ├── transition_state.py
+│   ├── neb_calculation.py
+│   └── activation_energy.py
+│
+├── catalysis/
+│   ├── adsorption_desorption.py
+│   ├── catalytic_cycle.py
+│   ├── free_energy_profile.py
+│   └── scaling_relations.py
+│
+├── molecular_dynamics/
+│   ├── aimd_workflow.py
+│   ├── reaxff_simulation.py
+│   └── thermal_stability.py
+│
+├── microkinetics/
+│   ├── reaction_rates.py
+│   ├── surface_coverage.py
+│   └── turnover_frequency.py
+│
+├── machine_learning/
+│   ├── ml_potential.py
+│   └── catalyst_screening.py
+│
+├── analysis/
+│   ├── energy_profile.py
+│   ├── pdos_visualization.py
+│   └── reaction_visualization.py
+│
+├── input/
+│   └── pseudopotentials/
+│
+└── output/
